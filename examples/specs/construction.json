@@ -1,0 +1,58 @@
+[
+  {
+    "id": "spec-01",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 33 00 - Submittal Procedures",
+    "page": 12,
+    "text": "Submittals shall be submitted to the Architect at least 14 days prior to the start of the work they describe. The Contractor shall allow a minimum of 14 days for Architect review of each submittal package. No work covered by a submittal shall proceed until that submittal has been returned with an action of Approved or Approved as Noted."
+  },
+  {
+    "id": "spec-02",
+    "source": "Project Manual, Volume 2 - Division 03",
+    "section": "03 30 00 - Cast-in-Place Concrete",
+    "page": 47,
+    "text": "Concrete shall attain a minimum compressive strength of 4000 psi at 28 days as determined by ASTM C39 test cylinders. All structural concrete shall be placed within the approved placement sequence and cured for a minimum of 7 continuous days."
+  },
+  {
+    "id": "spec-03",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 26 00 - Contract Modification Procedures",
+    "page": 8,
+    "text": "The Architect shall respond to each Request for Information (RFI) within 5 business days of receipt. RFIs received after 2:00 PM local time shall be deemed received on the following business day."
+  },
+  {
+    "id": "spec-04",
+    "source": "Project Manual, Volume 3 - Division 07",
+    "section": "07 84 00 - Firestopping",
+    "page": 33,
+    "text": "All penetrations through fire-rated assemblies shall be protected with an approved firestop system maintaining a 2-hour fire-resistance rating. Fire-rated assemblies shall not be penetrated without a listed system and a submitted detail."
+  },
+  {
+    "id": "spec-05",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 26 13 - Change Order Procedures",
+    "page": 10,
+    "text": "No change order shall be valid unless it is in writing and bears the written authorization of the Owner and the Architect. The Contractor shall not proceed with changed work prior to receipt of a fully executed written change order."
+  },
+  {
+    "id": "spec-06",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 78 36 - Warranties",
+    "page": 21,
+    "text": "The Contractor shall provide a written warranty covering all work and materials for a period of 1 year from the date of Substantial Completion. Warranty coverage shall include correction of all defective work at no additional cost to the Owner."
+  },
+  {
+    "id": "spec-07",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 35 23 - Owner Safety Requirements",
+    "page": 5,
+    "text": "Fall protection shall be provided for all employees exposed to a fall of 6 feet or more above a lower level. Guardrails, safety nets, or personal fall arrest systems shall be installed before any work at height commences."
+  },
+  {
+    "id": "spec-08",
+    "source": "Project Manual, Volume 1 - Division 01",
+    "section": "01 32 16 - Construction Progress Schedule",
+    "page": 15,
+    "text": "The Contract Time is of the essence. Liquidated damages shall be assessed at a rate of 2500 dollars per calendar day for each day the Work remains incomplete beyond the agreed Substantial Completion date, not as a penalty but as a reasonable estimate of delay costs."
+  }
+]
